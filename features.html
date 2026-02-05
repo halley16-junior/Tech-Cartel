@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Cartel | Features</title>
+<link rel="icon" type="image/png" sizes="64x64" href="./Assets/Favicon.png">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --purple:#7b2cff;
+      --neon-purple:#a855f7;
+      --dark:#0b0b0f;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:var(--dark);
+      color:white;
+      padding-top:80px;
+    }
+
+    .navbar{
+      backdrop-filter:blur(10px);
+      background:rgba(10,10,15,0.75);
+    }
+    
+     .feature-img{
+       max-width:100%;
+       filter: drop-shadow(0 0 25px rgba(155,92,255,0.4));
+              }
+
+.feature-img:hover{
+  transform: scale(1.03);
+  transition: 0.4s ease;
+}
+
+    .text-purple{color:var(--purple);}
+
+    .page-hero{
+      background:linear-gradient(135deg,#1a0933,#0b0b0f);
+      padding:80px 0;
+      text-align:center;
+    }
+
+    .feature-card{
+      background:#12121a;
+      border-radius:18px;
+      padding:30px;
+      transition:0.35s;
+      height:100%;
+    }
+
+    .feature-card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 30px rgba(123,44,255,0.45);
+    }
+
+    .icon{
+      font-size:40px;
+      margin-bottom:15px;
+      color:var(--neon-purple);
+    }
+
+    .spec-box{
+      background:#0f0f16;
+      border-left:4px solid var(--purple);
+      padding:20px;
+      border-radius:12px;
+    }
+  
+    footer{
+      background:#09090c;
+      color:#aaa;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-purple" href="index.html">TECH CARTEL</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="features.html">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="container py-5 mt-5">
+  <div class="row align-items-center">
+
+    <div class="col-lg-6">
+      <h1 class="text-white fw-bold">Built For Power & Performance</h1>
+      <p class="text-light">
+        Tech Cartel laptops combine speed, design and developer-focused performance.
+        From coding to gaming, experience next-level productivity.
+      </p>
+
+      <ul class="text-light">
+        <li>⚡ Ultra Fast SSD Storage</li>
+        <li>💻 High Refresh Displays</li>
+        <li>🚀 Latest Intel & Ryzen CPUs</li>
+        <li>🔋 Long Battery Life</li>
+      </ul>
+
+      <a href="shop.html" class="btn btn-purple mt-3">Shop Now</a>
+    </div>
+
+    <div class="col-lg-6 text-center">
+      <img src="./Assets/Main laptop.png" class="img-fluid feature-img">
+    </div>
+
+  </div>
+</section>
+           
+<section class="container py-5">
+  <div class="row text-center g-4">
+
+    <div class="col-md-4">
+      <div class="p-4 product-card">
+        <h4 class="text-purple">⚡ Speed</h4>
+        <p class="text-light">Blazing fast performance with SSD and powerful CPUs.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="p-4 product-card">
+        <h4 class="text-purple">🎯 Precision Design</h4>
+        <p class="text-light">Slim, premium aluminum body made for creators.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="p-4 product-card">
+        <h4 class="text-purple">🔋 Battery Life</h4>
+        <p class="text-light">Work all day without worrying about charging.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- HERO -->
+<section class="page-hero">
+  <div class="container">
+    <h1 class="fw-bold">Built Different.</h1>
+    <p class="lead">Every Tech Cartel laptop is engineered for power, speed and style.</p>
+  </div>
+</section>
+
+<!-- CORE FEATURES -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="feature-card text-center">
+          <div class="icon">⚡</div>
+          <h5>Extreme Performance</h5>
+          <p>Latest processors and SSDs give lightning‑fast boot and load times.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-card text-center">
+          <div class="icon">🎮</div>
+          <h5>Graphics Power</h5>
+          <p>High‑end GPUs for gaming, video editing and 3D rendering.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-card text-center">
+          <div class="icon">🔋</div>
+          <h5>All‑Day Battery</h5>
+          <p>Optimized power usage to keep you productive anywhere.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-card text-center">
+          <div class="icon">💻</div>
+          <h5>Developer Ready</h5>
+          <p>Perfect for coding, compiling, AI tasks and multitasking.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-card text-center">
+          <div class="icon">🌌</div>
+          <h5>Purple Neon Design</h5>
+          <p>Minimal dark build with glowing purple accents.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-card text-center">
+          <div class="icon">🛡️</div>
+          <h5>Durable Build</h5>
+          <p>Strong chassis built to survive daily heavy usage.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TECH SPECS STRIP -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="spec-box">
+          <h5 class="text-purple">Performance Specs</h5>
+          <p>Up to 32GB RAM • 2TB SSD • Latest Intel & AMD CPUs</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="spec-box">
+          <h5 class="text-purple">Display & Build</h5>
+          <p>144Hz displays • RGB keyboards • Ultra‑thin bezels</p>
+        </div>
+      </div>
+        <div class="col-md-6">
+        <div class="spec-box">
+          <h5 class="text-purple">Max Performance</h5>
+          <p>32GB Memory • 2TB Storage • Latest Intel & AMD Chips</p>
+        </div>
+      </div>
+        <div class="col-md-6">
+        <div class="spec-box">
+          <h5 class="text-purple">Built for Speed</h5>
+          <p>32GB RAM • 2TB SSD • New-Gen Intel & AMD CPUs</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-4 text-center">
+  <p>© 2026 Tech Cartel. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

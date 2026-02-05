@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Cartel | Products</title>
+<link rel="icon" type="image/png"  sizes="64x64" href="./Assets/Favicon.png">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --purple:#7b2cff;
+      --neon-purple:#a855f7;
+      --dark:#0b0b0f;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:var(--dark);
+      color:white;
+      padding-top:80px;
+    }
+
+    .navbar{
+      backdrop-filter:blur(10px);
+      background:rgba(10,10,15,0.75);
+    }
+
+    .text-purple{color:var(--purple);}    
+
+    .products-hero{
+      background:linear-gradient(135deg,#1a0933,#0b0b0f);
+      padding:80px 0;
+      text-align:center;
+    }
+
+    .product-card{
+      background:#12121a;
+      border-radius:20px;
+      border:1px solid rgba(155,92,255,0.3);
+      overflow:hidden;
+      transition:0.4s;
+      height:100%;
+    }
+
+    .product-card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 30px rgba(123,44,255,0.45);
+    }
+
+    .product-card img{
+      transition:0.4s;
+    }
+
+    .product-card:hover img{
+      transform:scale(1.05);
+    }
+
+    .badge-purple{
+      background:var(--purple);
+    }
+
+    .btn-purple{
+      background:var(--purple);
+      border:none;
+      color:white;
+    }
+
+    .btn-purple:hover{
+      background:var(--neon-purple);
+    }
+
+    footer{
+      background:#09090c;
+      color:#aaa;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-purple" href="index.html">TECH CARTEL</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="features.html">Features</a></li>
+        <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="products-hero">
+  <div class="container">
+    <h1 class="fw-bold">Our Laptops</h1>
+    <p class="lead">Designed for coders, gamers and creators who demand power.</p>
+  </div>
+</section>
+
+<!-- PRODUCT GRID -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- PRODUCT 1 -->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <span class="badge badge-purple position-absolute m-3">Best Seller</span>
+          <img src="./Assets/laptop-1.jpg" class="img-fluid">
+          <div class="card-body">
+            <h5 class="card-title">DevPro X15</h5>
+            <p>Work-Ready Specs • 16GB RAM • Ryzen 7 Engine</p>
+            <p class="small">Balanced power for multitasking and daily use.</p>
+            <h6 class="text-purple">$1,200,000</h6>
+            <a href="shop.html" class="btn btn-purple w-100">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 2 -->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <span class="badge badge-purple position-absolute m-3">Ultra Power</span>
+          <img src="./Assets/laptop-2.png" class="img-fluid">
+          <div class="card-body">
+            <h5 class="card-title">CodeMaster Z</h5>
+            <p>Boosted Performance — 1TB SSD • Ryzen 7 Power</p>
+            <p class="small">Fast loading and seamless workflow for daily use.</p>
+            <h6 class="text-purple">$940,000</h6>
+            <a href="shop.html" class="btn btn-purple w-100">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 3 -->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <span class="badge badge-purple position-absolute m-3">New</span>
+          <img src="./Assets/laptop-3.png" class="img-fluid">
+          <div class="card-body">
+            <h5 class="card-title">Cartel Air</h5>
+            <p>Super Smooth-Performance 8GB RAM • 512GB SSD • Intel i5</p>
+            <p class="small">Lightweight laptop for students, workers, creators and Professionals.</p>
+            <h6 class="text-purple">$850,000</h6>
+            <a href="shop.html" class="btn btn-purple w-100">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+     <!-- PRODUCT 4-->
+       <div class="col-md-4">
+        <div class="card product-card">
+          <span class="badge badge-purple position-absolute m-3">Best Seller</span>
+          <img src="./Assets/laptop-9.png" class="img-fluid">
+          <div class="card-body">
+            <h5 class="card-title">LG Gram 16</h5>
+            <p>Ryzen 7 Driven • 16GB RAM • Lightning 1TB SSD</p>
+            <p class="small">Made For Creators, Students And Professional</p>
+            <h6 class="text-purple">$820,000</h6>
+            <a href="shop.html" class="btn btn-purple w-100">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+         <!-- PRODUCT 5 -->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <span class="badge badge-purple position-absolute m-3">Best Seller</span>
+          <img src="./Assets/laptop-5.jpg" class="img-fluid">
+          <div class="card-body">
+            <h5 class="card-title">Razor Blade 15</h5>
+            <p>Smart Performance Setup: Ryzen 7 + 16GB RAM</p>
+            <p class="small">Handle projects, editing and productivity.</p>
+            <h6 class="text-purple">$730,000</h6>
+            <a href="shop.html" class="btn btn-purple w-100">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+            <!-- PRODUCT 6-->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <span class="badge badge-purple position-absolute m-3">Best Seller</span>
+          <img src="./Assets/laptop-8.png" class="img-fluid">
+          <div class="card-body">
+            <h5 class="card-title">HP Pavilion 15</h5>
+            <p>Ultra-Smooth Performance — 16GB RAM • 1TB SSD</p>
+            <p class="small">Best for coding sessions and browsing.</p>
+            <h6 class="text-purple">$680,000</h6>
+            <a href="shop.html" class="btn btn-purple w-100">Buy Now</a>
+          </div>
+        </div>
+      </div>
+           
+          <!-- PRODUCT 7-->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <span class="badge badge-purple position-absolute m-3">Best Seller</span>
+          <img src="./Assets/laptop-7.png" class="img-fluid">
+          <div class="card-body">
+            <h5 class="card-title">Lenovo Ideapad </h5>
+            <p>Ryzen 7 Speed • Large 1TB SSD • 16GB Memory</p>
+            <p class="small">Run apps faster, quicker and multi-task easily and smooth.</p>
+            <h6 class="text-purple">$610,000</h6>
+            <a href="shop.html" class="btn btn-purple w-100">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+          <!-- PRODUCT 8-->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <span class="badge badge-purple position-absolute m-3">Best Seller</span>
+          <img src="./Assets/laptop-8.png" class="img-fluid">
+          <div class="card-body">
+            <h5 class="card-title">MSI Katana GF66</h5>
+            <p>Advanced Ryzen 7 Laptop • 16GB RAM • 1TB SSD</p>
+            <p class="small">Built for speed, focus, performance an daily use.</p>
+            <h6 class="text-purple">$550,000</h6>
+            <a href="shop.html" class="btn btn-purple w-100">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+          <!-- PRODUCT 9-->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <span class="badge badge-purple position-absolute m-3">Best Seller</span>
+          <img src="./Assets/laptop-9.png" class="img-fluid">
+          <div class="card-body">
+            <h5 class="card-title">Acer Apsire 5</h5>
+            <p>Power Combo: 16GB RAM + 1TB SSD + Ryzen 7</p>
+            <p class="small">Smooth Performance for working, studying and Play.</p>
+            <h6 class="text-purple">$480,000</h6>
+            <a href="shop.html" class="btn btn-purple w-100">Buy Now</a>
+          </div>
+        </div>
+      </div>
+        
+          <!-- PRODUCT 10-->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <span class="badge badge-purple position-absolute m-3">Best Seller</span>
+          <img src="./Assets/laptop-8.png" class="img-fluid">
+          <div class="card-body">
+            <h5 class="card-title">Microsoft Surface Laptop 5</h5>
+            <p>Ryzen 7 Processor • Ultra-Fast 1TB SSD • 16GB RAM</p>
+            <p class="small">Ideal for multitasking and creative projects.</p>
+            <h6 class="text-purple">$420,000</h6>
+            <a href="shop.html" class="btn btn-purple w-100">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+           <!-- PRODUCT 11-->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <span class="badge badge-purple position-absolute m-3">Best Seller</span>
+          <img src="./Assets/laptop-11.png" class="img-fluid">
+          <div class="card-body">
+            <h5 class="card-title">ASUS ROG Zephyrus G14</h5>
+            <p>Pro Performance Specs — 16GB RAM | 1TB SSD | Ryzen 7</p>
+            <p class="small">Designed for productivity & efficient coding.</p>
+            <h6 class="text-purple">$370,000</h6>
+            <a href="shop.html" class="btn btn-purple w-100">Buy Now</a>
+          </div>
+        </div>
+      </div>
+   
+            <!-- PRODUCT 12-->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <span class="badge badge-purple position-absolute m-3">Best Seller</span>
+          <img src="./Assets/laptop-12.png" class="img-fluid">
+          <div class="card-body">
+            <h5 class="card-title">Dell XPS 13</h5>
+            <p>Next-Gen Ryzen 7 • Massive 1TB SSD • 16GB RAM</p>
+            <p class="small">Handle multiple apps with zero stress.</p>
+            <h6 class="text-purple">$310,000</h6>
+            <a href="shop.html" class="btn btn-purple w-100">Buy Now</a>
+          </div>
+        </div>
+      </div>
+         
+    <!-- PRODUCT 13-->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <span class="badge badge-purple position-absolute m-3">Best Seller</span>
+          <img src="./Assets/laptop-13.png" class="img-fluid">
+          <div class="card-body">
+            <h5 class="card-title">HP Envy x360</h5>
+            <p>High-Speed Ryzen 7 • 16GB RAM • 1TB SSD</p>
+            <p class="small">Perfect for work, study and seamless workflow.</p>
+            <h6 class="text-purple">$250,000</h6>
+            <a href="shop.html" class="btn btn-purple w-100">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+          <!-- PRODUCT 14-->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <span class="badge badge-purple position-absolute m-3">Best Seller</span>
+          <img src="./Assets/laptop-7.png" class="img-fluid">
+          <div class="card-body">
+            <h5 class="card-title">Samsung Galaxy Book3 Pro</h5>
+            <p>Ryzen 7 Performance • 16GB Memory • 1TB Storage</p>
+            <p class="small">Great for developers, creators and heavy users.</p>
+            <h6 class="text-purple">$220,000</h6>
+            <a href="shop.html" class="btn btn-purple w-100">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+              <!-- PRODUCT 15-->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <span class="badge badge-purple position-absolute m-3">Best Seller</span>
+          <img src="./Assets/laptop-7.png" class="img-fluid">
+          <div class="card-body">
+            <h5 class="card-title">Asus ViVoBook 15</h5>
+            <p>Ultra-Advanced 16GB RAM • 2TB SSD • Ryzen 7 Power</p>
+             <p class="small">for fast coding, smooth multitasking and daily productivity.</p>
+            <h6 class="text-purple">$190,000</h6>
+            <a href="shop.html" class="btn btn-purple w-100">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY OUR PRODUCTS -->
+<section class="py-5">
+  <div class="container">
+    <div class="row text-center g-4">
+      <div class="col-md-4">
+        <h5 class="text-purple">⚡ Speed</h5>
+        <p>Optimized hardware for instant performance.</p>
+      </div>
+      <div class="col-md-4">
+        <h5 class="text-purple">🛡️ Quality</h5>
+        <p>Durable materials and premium build.</p>
+      </div>
+      <div class="col-md-4">
+        <h5 class="text-purple">🎮 Power</h5>
+        <p>Handles gaming, editing and heavy tasks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-4 text-center">
+  <p>© 2026 Tech Cartel. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Cartel | Shop</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="./Assets/Favicon.png">
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --purple:#7b2cff;
+      --neon-purple:#a855f7;
+      --dark:#0b0b0f;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:var(--dark);
+      color:white;
+      padding-top:80px;
+    }
+
+    .navbar{
+      backdrop-filter:blur(10px);
+      background:rgba(10,10,15,0.75);
+    }
+
+    .text-purple{color:var(--purple);}    
+
+    .shop-hero{
+      background:linear-gradient(135deg,#1a0933,#0b0b0f);
+      padding:70px 0;
+      text-align:center;
+    }
+
+    .product-card{
+      background:#12121a;
+      border-radius:20px;
+      border:1px solid rgba(155,92,255,0.3);
+      padding:20px;
+      transition:0.35s;
+      height:100%;
+    }
+
+    .product-card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 30px rgba(123,44,255,0.45);
+    }
+
+    .product-card img{
+      transition:0.4s;
+    }
+
+    .product-card:hover img{
+      transform:scale(1.05);
+    }
+
+    .btn-purple{
+      background:var(--purple);
+      border:none;
+      color:white;
+    }
+
+    .btn-purple:hover{
+      background:var(--neon-purple);
+    }
+
+    .filter-box{
+      background:#12121a;
+      padding:20px;
+      border-radius:15px;
+    }
+
+    footer{
+      background:#09090c;
+      color:#aaa;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-purple" href="index.html">TECH CARTEL</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="features.html">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link active" href="shop.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <li class="nav-item">
+  <a class="nav-link">🛒 Cart (<span id="cart-count">0</span>)</a>
+</li>
+</nav>
+
+<!-- HERO -->
+<section class="shop-hero">
+  <div class="container">
+    <h1 class="fw-bold">Tech Cartel Store</h1>
+    <p class="lead">Choose your power. Upgrade your workflow.</p>
+  </div>
+</section>
+
+<!-- SHOP SECTION -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- SIDEBAR FILTER -->
+      <div class="col-lg-3">
+        <div class="filter-box">
+          <h5 class="text-purple">Filter</h5>
+          <p class="small">Category</p>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox"> Gaming
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox"> Coding
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox"> Student
+          </div>
+          <hr>
+          <p class="small">Price Range</p>
+          <input type="range" class="form-range">
+        </div>
+      </div>
+
+      <!-- PRODUCTS -->
+      <div class="col-lg-9">
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-4">
+            <div class="product-card">
+              <img src="./Assets/laptop-2.png" class="img-fluid">
+              <h5 class="mt-3">DevPro X15</h5>
+              <p class="small">16GB RAM • 1TB SSD • Ryzen 7</p>
+              <h6 class="text-purple">$1,200,000</h6>
+             <!---- <button class="btn btn-purple w-100">Add To Cart</button>-->
+              <button class="btn btn-purple w-100 add-cart"
+             data-name="DevPro X15"
+            data-price="12000000">
+           Add To Cart
+             </button>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="product-card">
+              <img src="./Assets/laptop-3.png" class="img-fluid">
+              <h5 class="mt-3">CodeMaster Z</h5>
+              <p class="small">32GB RAM • 2TB SSD • Intel i9</p>
+              <h6 class="text-purple">$940,000</h6>
+             <!---- <button class="btn btn-purple w-100">Add To Cart</button>--->
+              <button class="btn btn-purple w-100 add-cart"
+             data-name="CodeMaster Z"
+            data-price="940000">
+           Add To Cart
+             </button>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="product-card">
+              <img src="./Assets/laptop-9.png" class="img-fluid">
+              <h5 class="mt-3">Cartel Pro X</h5>
+              <p class="small">8GB RAM • 512GB SSD • Intel i5</p>
+              <h6 class="text-purple">$875,000</h6>
+              <!--<button class="btn btn-purple w-100">Add To Cart</button>-->
+              <button class="btn btn-purple w-100 add-cart"
+             data-name="Cartel Pro  X"
+            data-price="875000">
+           Add To Cart
+             </button>
+            </div>
+          </div>
+               
+            <div class="col-md-6 col-lg-4">
+            <div class="product-card">
+              <img src="./Assets/laptop-12.png" class="img-fluid">
+              <h5 class="mt-3">Cartel Air</h5>
+              <p class="small">8GB RAM • 512GB SSD • Intel i5</p>
+              <h6 class="text-purple">$850,000</h6>
+              <!--<button class="btn btn-purple w-100">Add To Cart</button>-->
+              <button class="btn btn-purple w-100 add-cart"
+             data-name="Cartel Air"
+            data-price="850000">
+           Add To Cart
+             </button>
+            </div>
+          </div>
+
+         <div class="col-md-6 col-lg-4">
+            <div class="product-card">
+              <img src="./Assets/laptop-7.png" class="img-fluid">
+              <h5 class="mt-3">Cartel Beast</h5>
+              <p class="small">8GB RAM • 512GB SSD • Intel i5</p>
+              <h6 class="text-purple">$1,600,000</h6>
+            <!----<button class="btn btn-purple w-100">Add To Cart</button>-->
+              <button class="btn btn-purple w-100 add-cart"
+             data-name="Cartel Beast"
+            data-price="16000000">
+           Add To Cart
+             </button>
+
+            </div>
+          </div>
+     
+           <div class="col-md-6 col-lg-4">
+            <div class="product-card">
+              <img src="./Assets/laptop-5.jpg" class="img-fluid">
+              <h5 class="mt-3">MacBook Air</h5>
+              <p class="small">8GB RAM • 512GB SSD • Intel i5</p>
+              <h6 class="text-purple">$2,700,000</h6>
+              <!--<button class="btn btn-purple w-100">Add To Cart</button>-->
+              <button class="btn btn-purple w-100 add-cart"
+             data-name="MacBook Air"
+            data-price="2700000">
+           Add To Cart
+             </button>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-4 text-center">
+  <p>© 2026 Tech Cartel</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+function updateCart(){
+  document.getElementById("cart-count").innerText = cart.length;
+  localStorage.setItem("cart", JSON.stringify(cart));
+}
+
+document.querySelectorAll(".add-cart").forEach(btn=>{
+  btn.addEventListener("click", function(){
+    let item = {
+      name: this.dataset.name,
+      price: this.dataset.price
+    };
+
+    cart.push(item);
+    updateCart();
+    alert(item.name + " added to cart 💜");
+  });
+});
+
+updateCart();
+</script>
+</body>
+</html>

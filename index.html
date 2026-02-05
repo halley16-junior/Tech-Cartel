@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Cartel</title>
+<link rel="icon" type="image/png" sizes="64x64" href="./Assets/Favicon.png">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --purple:#7b2cff;
+      --neon-purple:#a855f7;
+      --dark:#0b0b0f;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:var(--dark);
+      color:white;
+    }
+
+    .navbar{
+      backdrop-filter:blur(10px);
+      background:rgba(10,10,15,0.7);
+    }
+
+    .text-purple{color:var(--purple);}
+
+    .hero{
+      min-height:100vh;
+      background:radial-gradient(circle at top,#1a0933,#0b0b0f);
+      padding-top:80px;
+    }
+
+    .btn-purple{
+      background:var(--purple);
+      color:white;
+      border:none;
+    }
+
+    .btn-purple:hover{
+      background:var(--neon-purple);
+    }
+
+    .feature-card{
+      background:#12121a;
+      border-radius:15px;
+      padding:25px;
+      transition:0.3s;
+    }
+
+    .feature-card:hover{
+      transform:translateY(-8px);
+      box-shadow:0 0 20px rgba(123,44,255,0.4);
+    }
+
+    .product-card{
+      background:#12121a;
+      border:none;
+      border-radius:18px;
+      overflow:hidden;
+      transition:0.4s;
+    }
+
+    .product-card:hover{
+      transform:scale(1.03);
+      box-shadow:0 0 25px rgba(168,85,247,0.4);
+    }
+
+    footer{
+      background:#09090c;
+      color:#aaa;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-purple" href="index.html">TECH CARTEL</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="features.html">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero d-flex align-items-center text-center">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Powering <span class="text-purple">Coders</span></h1>
+    <p class="lead">High‑Performance Laptops Built for Developers & Creators</p>
+    <a href="shop.html" class="btn btn-purple me-2">Shop Laptops</a>
+    <a href="features.html" class="btn btn-outline-light">Explore Features</a>
+  </div>
+</section>
+
+<!-- FEATURES SECTION -->
+<section id="features" class="py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Why Choose Tech Cartel</h2>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="feature-card text-center">
+          <h5 class="text-purple">⚡ Ultra Fast</h5>
+          <p>Built with SSD speed and powerful processors for coding and gaming.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-card text-center">
+          <h5 class="text-purple">💻 Developer Ready</h5>
+          <p>Perfect for programming, design, editing and heavy multitasking.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-card text-center">
+          <h5 class="text-purple">🔋 Long Battery</h5>
+          <p>Work anywhere with long‑lasting battery life and lightweight design.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS PREVIEW -->
+<section id="products" class="py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Featured Laptops</h2>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="https://picsum.photos/400/250" class="img-fluid">
+          <div class="card-body">
+            <h5>Cartel Pro X</h5>
+            <p>16GB RAM • 1TB SSD • RTX Graphics • New Model AMD CPUs</p>
+            <a href="products2.html" class="btn btn-purple">View</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="https://picsum.photos/401/250" class="img-fluid">
+          <div class="card-body">
+            <h5>Cartel Air</h5>
+            <p>Lightweight laptop built for students and creators.</p>
+            <a href="products2.html" class="btn btn-purple">View</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="https://picsum.photos/402/250" class="img-fluid">
+          <div class="card-body">
+            <h5>Cartel Beast</h5>
+            <p>High‑performance gaming & development powerhouse.</p>
+            <a href="features.html" class="btn btn-purple">View</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER SECTION -->
+<section class="py-5 text-center">
+  <div class="container">
+    <h3 class="fw-bold">Join The Tech Cartel</h3>
+    <p>Get updates about new purple tech drops and laptop deals.</p>
+    <input type="email" class="form-control w-50 mx-auto mb-3" placeholder="Enter your email">
+    <button class="btn btn-purple">Subscribe</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-4 text-center">
+  <p>© 2026 Tech Cartel. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
